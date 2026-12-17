@@ -1,0 +1,17 @@
+SERVER LOG REPORT
+=================
+Lines: 30
+Words: 198
+Characters: 1536
+
+Severity counts:
+  INFO: 21
+  WARNING: 8
+  ERROR: 1
+
+Top 5 words:
+  database: 10
+  backup: 9
+  completed: 9
+  user: 7
+  successful: 7
